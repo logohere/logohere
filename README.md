@@ -2,7 +2,7 @@
 
 I'm a software developer working on developer tooling and software products, with a research interest in robotics, FPGA architectures and firmware reverse engineering.
 
-[LinkedIn](https://www.linkedin.com/in/justin-diclemente) · [Medium](https://justindico.medium.com/) · [Specdog](https://specdog.github.io/)
+[Website](https://justindiclemente.com/) · [LinkedIn](https://www.linkedin.com/in/justin-diclemente) · [Medium](https://justindico.medium.com/) · [Specdog](https://specdog.github.io/)
 
 ### Work
 
