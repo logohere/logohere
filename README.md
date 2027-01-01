@@ -1,33 +1,38 @@
 # Justin DiClemente
 
-I work in product development and software engineering. At [Magic Cabinet](https://www.magiccabinetai.com/), I build software that helps people design kitchens in 3D and turn those designs into cabinet quotes.
+I’m a software developer and photographer. My engineering interests include industrial automation, robotics, FPGA architectures and firmware reverse engineering.
 
-I previously served as CMO at Zap Protocol, which [partnered with the University of Connecticut’s School of Engineering](https://computing.engineering.uconn.edu/2020/10/08/zap-partners-with-the-uconn-school-of-engineering-to-advance-decentralized-finance-defi-applications-dapps-using-the-zap-protocol/) on decentralized finance applications.
+[Website](https://justindiclemente.com/) · [LinkedIn](https://www.linkedin.com/in/justin-diclemente) · [Medium](https://justindico.medium.com/) · [Specdog](https://specdog.github.io/)
 
-I also work as a photographer and explore industrial automation through hardware and software projects.
+### Work
 
-[Website](https://justindiclemente.com/) · [LinkedIn](https://www.linkedin.com/in/justin-diclemente) · [Writing](https://justindico.medium.com/)
+- [Magic Cabinet](https://www.magiccabinetai.com/) — I build software for 3D kitchen design and cabinet quoting.
+- Zap Protocol — former CMO. Zap [partnered with UConn’s School of Engineering](https://computing.engineering.uconn.edu/2020/10/08/zap-partners-with-the-uconn-school-of-engineering-to-advance-decentralized-finance-defi-applications-dapps-using-the-zap-protocol/) on a senior design project in decentralized finance.
+- [Blockchain Center](https://medium.com/blockchaincenter/about) — technical publishing and developer events.
 
-## Speaking and recognition
+### Open source
 
-- **[Reverse Engineer Anything](https://www.meetup.com/code-coffee-philly/events/317127372/) · Pennovation Center, Philadelphia** — In November 2026, I spoke about using FPGA simulation to trace how CNC controller firmware turns software commands into machine motion.
-- **[Hackatsuon Award](https://ksnmix.jp/%E6%BB%9E%E5%9C%A8%E5%9E%8B%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3%E3%80%8C%E6%B0%97%E4%BB%99%E6%B2%BC%E3%83%8F%E3%83%83%E3%82%AB%E3%83%84%E3%82%AA%E3%83%B32026%E3%80%8D%E3%82%92%E9%96%8B/) · Kesennuma, Japan** — Eric Manganaro and I proposed [GALAXSI](https://www.galaxsi.org/), a shared manufacturing and training facility for local businesses, during the [2026 residency](https://hackatsuon.github.io/projects-2026/#galaxsi).
-- **[ENS integration prize](https://ethglobal.com/showcase/realm-kz4d5) · ETHGlobal New York** — Our 2026 project, Realm, used ENS names to help people find AI agents in an encrypted messaging app.
-- **[Building Agentic PropTech](https://luma.com/2pu7aq66) · Philadelphia** — I co-hosted a live demo and discussion on AI in real estate technology.
+- [Leash](https://github.com/specdog/leash) — Rust robotics runtime.
+- [Architecture Lab](https://github.com/logohere/architecture-lab) — experimental FPGA architectures and simulation.
+- [Reforge Bench](https://github.com/logohere/reforge-bench) — Rust workbench for hardware inspection and reverse engineering.
+- [RustPLC](https://github.com/logohere/rustplc) — PLC development and simulation tools.
+- [Dotdog](https://github.com/specdog/dotdog) — a tool I maintain for tracing connections between specifications and source code.
 
-## Selected projects
+### Awards
 
-| Project | What it does |
-| --- | --- |
-| **[Reforge Bench](https://github.com/logohere/reforge-bench)** | A Rust workbench for inspecting waveforms and [tracing connections between firmware and hardware](https://github.com/logohere/reforge-bench/blob/main/docs/rea-maps.md). Available as a macOS source preview. |
-| **[Architecture Lab](https://github.com/logohere/architecture-lab#benchmark)** | A Rust model and a SystemVerilog core for studying arithmetic circuits. The benchmark shows when adding execution lanes stops saving cycles. |
-| **[RustPLC](https://github.com/logohere/rustplc)** | An editor, Structured Text compiler and local simulator for industrial control programs. |
-| **[Leash](https://github.com/specdog/leash)** | A Rust robotics runtime I contribute to. Developers can simulate commands and replay recorded runs. |
-| **[Reel Deal](https://github.com/reeldeal-xyz/reeldeal)** | Our [ETHGlobal Tokyo prototype](https://ethglobal.com/showcase/reel-deal-gysa9) uses ocean data to trigger relief payments for aquaculture farmers. |
-| **[Dotdog](https://github.com/specdog/dotdog)** | An open-source tool I maintain for tracing connections between specifications and source code. |
+| Award | Project | Year |
+| :--- | :--- | :--- |
+| **ENS integration prize** — ETHGlobal New York | [Realm](https://ethglobal.com/showcase/realm-kz4d5) | 2026 |
+| **[Hackatsuon Award](https://ksnmix.jp/%E6%BB%9E%E5%9C%A8%E5%9E%8B%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3%E3%80%8C%E6%B0%97%E4%BB%99%E6%B2%BC%E3%83%8F%E3%83%83%E3%82%AB%E3%83%84%E3%82%AA%E3%83%B32026%E3%80%8D%E3%82%92%E9%96%8B/)** — Kesennuma, Japan | [GALAXSI](https://www.galaxsi.org/) | 2026 |
 
-## Writing and contributions
+### Residencies and events
 
-- [Blockchain Center](https://medium.com/blockchaincenter/about) · [Hack the Holidays](https://medium.com/blockchaincenter/hack-the-holidays-is-here-join-the-biggest-hackathon-of-the-season-6892422d1f97)
-- [Codex backlog index](https://github.com/logohere/codex-backlog-index) — I organized 11,813 public issues into a searchable snapshot of the August 2026 backlog.
-- [Spec Kit extension proposal](https://github.com/github/spec-kit/issues/3555)
+- **Hackatsuon, Japan (2026)** — [developer residency](https://hackatsuon.github.io/projects-2026/#galaxsi), Kesennuma, Miyagi.
+- **ETHGlobal Tokyo (2026)** — [Reel Deal](https://ethglobal.com/showcase/reel-deal-gysa9), aquaculture relief fund prototype.
+- **[Reverse Engineer Anything](https://www.meetup.com/code-coffee-philly/events/317127372/) (2026)** — I spoke at Pennovation Center in Philadelphia about FPGA simulation for CNC control.
+- **Building Agentic PropTech (2026)** — [co-host](https://luma.com/2pu7aq66), Philadelphia.
+- **Hack the Holidays (2020)** — [Blockchain Center developer community](https://medium.com/blockchaincenter/hack-the-holidays-is-here-join-the-biggest-hackathon-of-the-season-6892422d1f97).
+
+### Writing and contributions
+
+[Technical publications](https://justindico.medium.com/) · [Codex backlog index](https://github.com/logohere/codex-backlog-index) · [Spec Kit proposal](https://github.com/github/spec-kit/issues/3555)
