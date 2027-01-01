@@ -8,7 +8,7 @@ I’m a software developer and photographer. My engineering interests include in
 
 - [Magic Cabinet](https://www.magiccabinetai.com/) — I build software for 3D kitchen design and cabinet quoting.
 - [Zap Protocol](https://zap.org/) — former CMO. Zap [partnered with UConn’s School of Engineering](https://computing.engineering.uconn.edu/2020/10/08/zap-partners-with-the-uconn-school-of-engineering-to-advance-decentralized-finance-defi-applications-dapps-using-the-zap-protocol/) on a senior design project in decentralized finance.
-- [Blockchain Center](https://medium.com/blockchaincenter/about) — technical publishing and developer events.
+- [Blockchain Center](https://medium.com/blockchaincenter/about) — former Marketing Director.
 
 ### Open source
 
