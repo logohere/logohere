@@ -2,15 +2,11 @@
 
 I work in product development and software engineering. At [Magic Cabinet](https://www.magiccabinetai.com/), I build software that helps people design kitchens in 3D and turn those designs into cabinet quotes.
 
-Previously, I was CMO at [Zap Protocol](#zap-protocol). I also work as a photographer and explore industrial automation through hardware and software projects.
+I previously served as CMO at Zap Protocol, which [partnered with the University of Connecticut’s School of Engineering](https://computing.engineering.uconn.edu/2020/10/08/zap-partners-with-the-uconn-school-of-engineering-to-advance-decentralized-finance-defi-applications-dapps-using-the-zap-protocol/) on decentralized finance applications.
+
+I also work as a photographer and explore industrial automation through hardware and software projects.
 
 [Website](https://justindiclemente.com/) · [LinkedIn](https://www.linkedin.com/in/justin-diclemente) · [Writing](https://justindico.medium.com/)
-
-## Zap Protocol
-
-As CMO, I worked on product communications and developer tooling. I wrote about [Zap’s oracle network and dashboard](https://justindico.medium.com/zap-protocol-beta-2-0-development-update-659fbbbaf037) and covered the [marketplace launch on Ethereum and Binance Smart Chain](https://medium.com/the-zap-project/zap-protocol-nft-marketplace-is-live-on-mainnet-f813befe3cc4).
-
-I helped plan the Java SDK by documenting [the oracle port from TypeScript](https://github.com/zapproject/jzap/issues/13) and [test requirements](https://github.com/zapproject/jzap/issues/41). Zap also [partnered with UConn engineering students](https://computing.engineering.uconn.edu/2020/10/08/zap-partners-with-the-uconn-school-of-engineering-to-advance-decentralized-finance-defi-applications-dapps-using-the-zap-protocol/) on decentralized finance applications.
 
 ## Speaking and recognition
 
@@ -32,6 +28,6 @@ I helped plan the Java SDK by documenting [the oracle port from TypeScript](http
 
 ## Writing and contributions
 
-- [Impermanent loss on decentralized exchanges](https://medium.com/the-zap-project/impermanent-loss-on-decentralized-exchanges-91140f1e28a6) · [Blockchain Center](https://medium.com/blockchaincenter/about) · [Hack the Holidays](https://medium.com/blockchaincenter/hack-the-holidays-is-here-join-the-biggest-hackathon-of-the-season-6892422d1f97)
+- [Blockchain Center](https://medium.com/blockchaincenter/about) · [Hack the Holidays](https://medium.com/blockchaincenter/hack-the-holidays-is-here-join-the-biggest-hackathon-of-the-season-6892422d1f97)
 - [Codex backlog index](https://github.com/logohere/codex-backlog-index) — I organized 11,813 public issues into a searchable snapshot of the August 2026 backlog.
 - [Spec Kit extension proposal](https://github.com/github/spec-kit/issues/3555)
